@@ -1,0 +1,37 @@
+# Dependabot version updates: one grouped pull request per ecosystem a week.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/npm/shellwright"
+      - "/npm/shellwright-darwin-arm64"
+      - "/npm/shellwright-darwin-x64"
+      - "/npm/shellwright-linux-x64"
+      - "/npm/shellwright-win32-x64"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      npm:
+        patterns:
+          - "*"
+  - package-ecosystem: "cargo"
+    directories:
+      - "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      cargo:
+        patterns:
+          - "*"
+  - package-ecosystem: "nuget"
+    directories:
+      - "/cli-tests/DotnetSpectreTest"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      nuget:
+        patterns:
+          - "*"
